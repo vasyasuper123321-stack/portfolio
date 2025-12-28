@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="../static/css/style.css" />
+    <title>Портфолио</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header__nav main-nav">
+        <ul class="main-nav__list main-list">
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#home">HOME</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#about">ABOUT</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#skills">MY SKILLS</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <!-- Секция превью -->
+      <section class="main__home home" id="home">
+        <h1 class="home__title">Ostapets Vasiliy</h1>
+        <p class="home__subtitle">WEB-DEVELOPER, PYTHON PROGRAMMER, FLASK</p>
+      </section>
+      <!-- Секция с рассказом о себе -->
+      <section class="main__about about" id="about">
+        <h2 class="about__title">ABOUT ME</h2>
+        <div class="about__info info-block">
+          <p class="info-block__text">
+            Я учусь в школе Koodland на курсе python pro
+          </p>
+          <img
+            class="info-block__img"
+            src="https://i.pinimg.com/736x/bf/c3/b7/bfc3b78ea97bd972e4065fd32fde73b1.jpg"
+            alt="me"
+            width="250"
+            height="250"
+          />
+        </div>
+      </section>
+      <!-- Секция со скиллами -->
+      <section class="main__skills skills" id="skills">
+        <h2 class="skills__title">MY SKILLS</h2>
+        <form action="/" method="POST">
+          <ul class="skills__list skills-list">
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/python.png"
+                alt="python"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_python" value="SHOW PROJECT">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="data:image/jpeg;base64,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"
+                alt="tg"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_tg" value="SHOW PROJECT">
+            </li>
+          </ul>
+        </form>
+        {% if button_python%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/python-project.png" alt="project" width="500">
+              <a class="project__link" href="https://github.com/vasyasuper123321-stack/ecoener">Открыть на GitHub</a>
+          </div>
+        {% endif %}
+        {% if button_tg%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="static/img/tg.png" alt="project" width="500">
+              <a class="project__link" href="https://web.telegram.org/a/#8229265257">Открыть в телеграме</a>
+          </div>
+        {% endif %}
+        
+      </section>
+      <!-- Секция с формой обратной связи -->
+      <section class="main__feedback feedback" id="feedback">
+        <h2 class="feedback__title">FEEDBACK</h2>
+        <form action="" method="POST" class="feedback__form form">
+          <label for="email">
+            <input type="email" class="form__input" name="email" id="email" placeholder="Введите E-mail" required>
+          </label>
+          <label for="text">
+            <textarea name="text" class="form__input" id="text" cols="70" rows="10" required placeholder="Комментарий"></textarea>
+          </label>
+          <button class="form__button" type="submit">ОТПРАВИТЬ</button>
+        </form>
+      </section>
+    </main>
+    <!-- Подвал для ссылок на соц-сети -->
+    <footer>
+
+    </footer>
+  </body>
+</html>
